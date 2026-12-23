@@ -1,0 +1,4 @@
+rpms/
+*.rpm
+*.list
+.DS_Store
